@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Heart, Mail, RotateCcw } from "lucide-react";
 
 const LETTER = `My Dearest,
 
@@ -11,7 +12,7 @@ You are my favorite notification, my best good morning, and the reason I smile a
 Every moment with you feels like a beautiful dream I never want to wake up from.
 
 Forever & Always,
-Your Valentine 💌`;
+Your Valentine`;
 
 const LoveLetterSection = () => {
   const [displayed, setDisplayed] = useState("");
@@ -40,7 +41,6 @@ const LoveLetterSection = () => {
     return () => clearTimeout(timeout);
   }, [isTyping, displayed]);
 
-  // Trigger on scroll into view
   useEffect(() => {
     const el = sectionRef.current;
     if (!el) return;
@@ -59,14 +59,12 @@ const LoveLetterSection = () => {
       <Card className="max-w-xl w-full bg-card shadow-xl border-primary/10">
         <CardContent className="p-8 sm:p-12">
           <div className="flex items-center gap-2 mb-6">
-            <span className="text-2xl" style={{ animation: "pulse-heart 1.5s ease-in-out infinite" }}>
-              💗
-            </span>
-            <h2 className="font-display text-2xl sm:text-3xl text-primary font-semibold">
+            <Heart className="w-7 h-7 text-primary fill-current" style={{ animation: "pulse-heart 1.5s ease-in-out infinite" }} />
+            <h2 className="font-display text-3xl sm:text-4xl text-primary font-semibold">
               A Letter For You
             </h2>
           </div>
-          <div className="font-body text-foreground/80 leading-relaxed whitespace-pre-line min-h-[280px]">
+          <div className="font-body text-lg sm:text-xl text-foreground/80 leading-relaxed whitespace-pre-line min-h-[280px]">
             {displayed}
             {isTyping && (
               <span
@@ -79,9 +77,9 @@ const LoveLetterSection = () => {
             <Button
               variant="ghost"
               onClick={startTyping}
-              className="mt-6 text-primary hover:text-primary/80"
+              className="mt-6 text-primary hover:text-primary/80 flex items-center gap-2"
             >
-              Replay 💌
+              <RotateCcw className="w-4 h-4" /> Replay
             </Button>
           )}
         </CardContent>
