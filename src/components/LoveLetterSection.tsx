@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Heart, Mail, RotateCcw } from "lucide-react";
+import { Heart, RotateCcw } from "lucide-react";
 
 const LETTER = `My Dearest,
 
@@ -56,15 +56,15 @@ const LoveLetterSection = () => {
 
   return (
     <section ref={sectionRef} className="py-24 px-4 flex justify-center">
-      <Card className="max-w-xl w-full bg-card shadow-xl border-primary/10">
+      <Card className="max-w-xl w-full bg-card/80 backdrop-blur-sm shadow-2xl border-border">
         <CardContent className="p-8 sm:p-12">
           <div className="flex items-center gap-2 mb-6">
-            <Heart className="w-9 h-9 text-primary fill-current" style={{ animation: "pulse-heart 1.5s ease-in-out infinite" }} />
-            <h2 className="font-display text-4xl sm:text-5xl text-primary font-semibold">
+            <Heart className="w-7 h-7 text-primary fill-current" style={{ animation: "pulse-heart 1.5s ease-in-out infinite" }} />
+            <h2 className="font-display text-3xl sm:text-4xl text-foreground font-semibold">
               A Letter For You
             </h2>
           </div>
-          <div className="font-script text-xl sm:text-2xl md:text-3xl text-foreground/80 leading-relaxed whitespace-pre-line min-h-[280px]">
+          <div className="text-lg sm:text-xl text-foreground/80 leading-relaxed whitespace-pre-line min-h-[280px] font-body">
             {displayed}
             {isTyping && (
               <span
