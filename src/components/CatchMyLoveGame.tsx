@@ -60,22 +60,22 @@ const CatchMyLoveGame = () => {
   }, []);
 
   const getEndMessage = () => {
-    if (score < 5) return { text: "Hmm… I need more love", icon: <HeartCrack className="w-16 h-16 text-primary" /> };
-    if (score <= 10) return { text: "Okayyy you're trying", icon: <Heart className="w-16 h-16 text-primary fill-current" /> };
-    return { text: "Certified Love Champion", icon: <Trophy className="w-16 h-16 text-primary" /> };
+    if (score < 5) return { text: "Hmm… I need more love", icon: <HeartCrack className="w-20 h-20 text-primary" /> };
+    if (score <= 10) return { text: "Okayyy you're trying", icon: <Heart className="w-20 h-20 text-primary fill-current" /> };
+    return { text: "Certified Love Champion", icon: <Trophy className="w-20 h-20 text-primary" /> };
   };
 
   return (
     <section className="py-24 px-4 flex justify-center">
       <Card className="max-w-lg w-full bg-card shadow-xl border-primary/10">
         <CardContent className="p-8">
-          <h2 className="font-display text-3xl sm:text-4xl text-primary font-semibold text-center mb-6 flex items-center justify-center gap-2">
-            <Gamepad2 className="w-8 h-8" /> Catch My Love
+          <h2 className="font-display text-4xl sm:text-5xl text-primary font-semibold text-center mb-6 flex items-center justify-center gap-2">
+            <Gamepad2 className="w-10 h-10" /> Catch My Love
           </h2>
 
           {gameState === "idle" && (
             <div className="text-center" style={{ animation: "fade-in-up 0.5s ease-out" }}>
-              <p className="text-lg text-muted-foreground mb-6 font-body">
+              <p className="text-xl sm:text-2xl text-muted-foreground mb-6 font-body">
                 Click the floating hearts as fast as you can! You have 15 seconds
               </p>
               <Button onClick={startGame} className="rounded-full px-8 py-5 text-lg bg-primary text-primary-foreground flex items-center gap-2 mx-auto">
