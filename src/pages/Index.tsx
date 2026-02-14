@@ -1,7 +1,6 @@
 import StarfieldBackground from "@/components/StarfieldBackground";
 import HeroSection from "@/components/HeroSection";
 import DigitalRoseGift from "@/components/DigitalRoseGift";
-import MusicToggle from "@/components/MusicToggle";
 import { Heart } from "lucide-react";
 
 const Index = () => {
@@ -15,7 +14,6 @@ const Index = () => {
           Made with <Heart className="w-4 h-4 text-primary fill-current" /> just for you
         </footer>
       </main>
-      <MusicToggle />
     </div>
   );
 };
