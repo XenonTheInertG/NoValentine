@@ -5,7 +5,7 @@ const HeartSvg = ({ size, opacity, className, style }: { size: number; opacity: 
     width={size}
     height={size}
     viewBox="0 0 24 24"
-    fill="hsl(330, 85%, 35%)"
+    fill="hsl(0, 75%, 30%)"
     className={className}
     style={{ opacity, ...style }}
   >
@@ -74,7 +74,7 @@ const FloatingHearts = () => {
 
       {/* Decorative banner ribbon at top */}
       <div className="fixed top-0 left-0 right-0 h-1 z-0" style={{
-        background: `linear-gradient(90deg, transparent, hsl(330 85% 35% / 0.4), hsl(340 95% 38% / 0.4), hsl(330 85% 35% / 0.4), transparent)`
+        background: `linear-gradient(90deg, transparent, hsl(0 75% 30% / 0.4), hsl(350 85% 35% / 0.4), hsl(0 75% 30% / 0.4), transparent)`
       }} />
     </>
   );
