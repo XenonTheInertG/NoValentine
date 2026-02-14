@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Lock, Heart } from "lucide-react";
 
 const SECRET_PASSWORD = "iloveyou";
 
@@ -24,14 +25,14 @@ const SecretMessageSection = () => {
     <section className="py-24 px-4 flex justify-center">
       <Card className="max-w-md w-full bg-card shadow-xl border-primary/10 relative overflow-hidden">
         <CardContent className="p-8 sm:p-12 text-center">
-          <h2 className="font-display text-2xl sm:text-3xl text-primary font-semibold mb-2">
-            🔐 Secret Message
+          <h2 className="font-display text-3xl sm:text-4xl text-primary font-semibold mb-2 flex items-center justify-center gap-2">
+            <Lock className="w-7 h-7" /> Secret Message
           </h2>
-          <p className="text-muted-foreground text-sm font-body mb-6">
+          <p className="text-lg text-muted-foreground font-body mb-6">
             Enter the magic words to unlock my heart…
           </p>
-          <p className="text-xs text-muted-foreground/60 font-body mb-4 italic">
-            Hint: Three words, no spaces, all lowercase 💕
+          <p className="text-sm text-muted-foreground/60 font-body mb-4 italic">
+            Hint: Three words, no spaces, all lowercase
           </p>
 
           {!revealed ? (
@@ -48,11 +49,11 @@ const SecretMessageSection = () => {
               />
               {wrong && (
                 <p className="text-accent text-sm font-body">
-                  Nope! Try again 😘
+                  Nope! Try again
                 </p>
               )}
-              <Button type="submit" className="rounded-full px-8 bg-primary text-primary-foreground w-full">
-                Unlock 💖
+              <Button type="submit" className="rounded-full px-8 bg-primary text-primary-foreground w-full flex items-center justify-center gap-2">
+                Unlock <Heart className="w-4 h-4 fill-current" />
               </Button>
             </form>
           ) : (
@@ -63,14 +64,14 @@ const SecretMessageSection = () => {
                 background: "hsl(var(--valentine-pink-light))",
               }}
             >
-              <p className="text-4xl mb-4">💖</p>
-              <p className="font-display text-lg text-primary font-semibold leading-relaxed">
+              <Heart className="w-10 h-10 text-primary fill-current mx-auto mb-4" />
+              <p className="font-display text-lg sm:text-xl text-primary font-semibold leading-relaxed">
                 You are the most beautiful thing that has ever happened to me. 
                 Every heartbeat whispers your name, and every star in the sky 
                 reminds me of the sparkle in your eyes.
               </p>
               <p className="mt-4 text-muted-foreground font-body text-sm">
-                — Yours, forever and always 💕
+                — Yours, forever and always
               </p>
             </div>
           )}
