@@ -32,10 +32,10 @@ const LoveMeterSection = () => {
   return (
     <section ref={ref} className="py-24 px-4 flex justify-center">
       <div className="max-w-md w-full text-center">
-        <h2 className="font-display text-3xl sm:text-4xl text-primary font-semibold mb-4 flex items-center justify-center gap-2">
-          <Heart className="w-8 h-8 fill-current" /> Love Meter
+        <h2 className="font-display text-4xl sm:text-5xl text-primary font-semibold mb-4 flex items-center justify-center gap-2">
+          <Heart className="w-10 h-10 fill-current" /> Love Meter
         </h2>
-        <p className="text-lg text-muted-foreground font-body mb-8">
+        <p className="text-xl sm:text-2xl text-muted-foreground font-body mb-8">
           Measuring how much I adore you…
         </p>
         <div className="w-full h-6 bg-muted rounded-full overflow-hidden mb-4 relative">
@@ -47,7 +47,7 @@ const LoveMeterSection = () => {
             }}
           />
         </div>
-        <p className="font-display text-2xl text-primary font-bold mb-2">{value}%</p>
+        <p className="font-display text-3xl sm:text-4xl text-primary font-bold mb-2">{value}%</p>
         {overflow && (
           <div style={{ animation: "fade-in-up 0.5s ease-out" }}>
             <p

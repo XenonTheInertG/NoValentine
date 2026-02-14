@@ -15,32 +15,32 @@
     --popover: 330 20% 97%;
     --popover-foreground: 330 50% 10%;
 
-    --primary: 330 85% 40%;
+    --primary: 330 85% 35%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 330 35% 88%;
-    --secondary-foreground: 330 50% 15%;
+    --secondary: 330 35% 85%;
+    --secondary-foreground: 330 50% 12%;
 
-    --muted: 330 20% 90%;
-    --muted-foreground: 330 20% 38%;
+    --muted: 330 20% 88%;
+    --muted-foreground: 330 20% 32%;
 
-    --accent: 340 95% 42%;
+    --accent: 340 95% 38%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 330 25% 82%;
-    --input: 330 25% 78%;
-    --ring: 330 85% 40%;
+    --border: 330 25% 78%;
+    --input: 330 25% 74%;
+    --ring: 330 85% 35%;
 
     --radius: 1rem;
 
-    --valentine-blush: 330 40% 87%;
-    --valentine-cream: 330 25% 92%;
-    --valentine-rose: 330 85% 40%;
-    --valentine-red: 340 95% 42%;
-    --valentine-pink-light: 330 35% 90%;
+    --valentine-blush: 330 40% 84%;
+    --valentine-cream: 330 25% 90%;
+    --valentine-rose: 330 85% 35%;
+    --valentine-red: 340 95% 38%;
+    --valentine-pink-light: 330 35% 87%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;

@@ -25,10 +25,10 @@ const SecretMessageSection = () => {
     <section className="py-24 px-4 flex justify-center">
       <Card className="max-w-md w-full bg-card shadow-xl border-primary/10 relative overflow-hidden">
         <CardContent className="p-8 sm:p-12 text-center">
-          <h2 className="font-display text-3xl sm:text-4xl text-primary font-semibold mb-2 flex items-center justify-center gap-2">
-            <Lock className="w-7 h-7" /> Secret Message
+          <h2 className="font-display text-4xl sm:text-5xl text-primary font-semibold mb-2 flex items-center justify-center gap-2">
+            <Lock className="w-9 h-9" /> Secret Message
           </h2>
-          <p className="text-lg text-muted-foreground font-body mb-6">
+          <p className="text-xl sm:text-2xl text-muted-foreground font-body mb-6">
             Enter the magic words to unlock my heart…
           </p>
           <p className="text-sm text-muted-foreground/60 font-body mb-4 italic">
@@ -65,7 +65,7 @@ const SecretMessageSection = () => {
               }}
             >
               <Heart className="w-10 h-10 text-primary fill-current mx-auto mb-4" />
-              <p className="font-display text-lg sm:text-xl text-primary font-semibold leading-relaxed">
+              <p className="font-script text-xl sm:text-2xl text-primary font-semibold leading-relaxed">
                 You are the most beautiful thing that has ever happened to me. 
                 Every heartbeat whispers your name, and every star in the sky 
                 reminds me of the sparkle in your eyes.
