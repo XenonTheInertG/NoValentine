@@ -81,3 +81,137 @@
   0% { opacity: 0; transform: translateY(30px); }
   100% { opacity: 1; transform: translateY(0); }
 }
+
+/* Digital Rose Styles */
+.rose-container {
+  position: relative;
+  width: 160px;
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  transition: filter 0.5s ease;
+}
+
+.rose-container.bloomed {
+  filter: drop-shadow(0 0 20px hsl(350 80% 45% / 0.4));
+  animation: rose-glow 2s ease-in-out infinite 1.5s;
+}
+
+.rose-stem {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 0;
+  background: hsl(140, 40%, 30%);
+  border-radius: 2px;
+  transition: height 0.6s ease;
+}
+
+.rose-stem.stem-animate {
+  height: 120px;
+  animation: stem-grow 0.6s ease-out forwards;
+}
+
+.rose-leaf {
+  position: absolute;
+  width: 24px;
+  height: 12px;
+  background: hsl(140, 40%, 30%);
+  border-radius: 50% 50% 50% 0;
+  opacity: 0;
+  transition: opacity 0.3s ease 0.4s;
+}
+
+.stem-animate .rose-leaf {
+  opacity: 1;
+}
+
+.rose-leaf-left {
+  top: 40px;
+  left: -20px;
+  transform: rotate(-30deg);
+}
+
+.rose-leaf-right {
+  top: 65px;
+  right: -20px;
+  transform: rotate(30deg) scaleX(-1);
+}
+
+.rose-head {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 80px;
+}
+
+.rose-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background: hsl(350, 80%, 35%);
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.rose-petal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 44px;
+  background: hsl(350, 80%, 45%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  transform-origin: bottom center;
+  transform: translate(-50%, -100%) rotate(0deg) scale(0.3);
+  opacity: 0.8;
+  z-index: 5;
+}
+
+.rose-petal-1 { transform: translate(-50%, -100%) rotate(0deg) scale(0.3); z-index: 6; background: hsl(350, 80%, 42%); }
+.rose-petal-2 { transform: translate(-50%, -100%) rotate(60deg) scale(0.3); z-index: 5; background: hsl(350, 80%, 45%); }
+.rose-petal-3 { transform: translate(-50%, -100%) rotate(120deg) scale(0.3); z-index: 4; background: hsl(350, 75%, 48%); }
+.rose-petal-4 { transform: translate(-50%, -100%) rotate(180deg) scale(0.3); z-index: 3; background: hsl(350, 75%, 50%); }
+.rose-petal-5 { transform: translate(-50%, -100%) rotate(240deg) scale(0.3); z-index: 2; background: hsl(350, 70%, 52%); }
+.rose-petal-6 { transform: translate(-50%, -100%) rotate(300deg) scale(0.3); z-index: 1; background: hsl(350, 70%, 55%); }
+
+.rose-petal.petal-animate {
+  animation: petal-bloom 0.6s ease-out forwards;
+}
+
+@keyframes petal-bloom {
+  0% {
+    transform: translate(-50%, -100%) rotate(var(--base-rotation, 0deg)) scale(0.3);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(-50%, -100%) rotate(var(--base-rotation, 0deg)) scale(1);
+    opacity: 1;
+  }
+}
+
+.rose-petal-1.petal-animate { --base-rotation: 0deg; }
+.rose-petal-2.petal-animate { --base-rotation: 60deg; }
+.rose-petal-3.petal-animate { --base-rotation: 120deg; }
+.rose-petal-4.petal-animate { --base-rotation: 180deg; }
+.rose-petal-5.petal-animate { --base-rotation: 240deg; }
+.rose-petal-6.petal-animate { --base-rotation: 300deg; }
+
+@keyframes rose-glow {
+  0%, 100% { filter: drop-shadow(0 0 20px hsl(350 80% 45% / 0.4)); }
+  50% { filter: drop-shadow(0 0 35px hsl(350 80% 45% / 0.6)); }
+}
+
+@keyframes stem-grow {
+  0% { height: 0; }
+  100% { height: 120px; }
+}
