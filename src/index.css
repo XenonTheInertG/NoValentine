@@ -2,84 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&display=swap');
 
 @layer base {
   :root {
-    --background: 0 15% 8%;
-    --foreground: 0 10% 90%;
+    --background: 0 0% 3%;
+    --foreground: 0 0% 93%;
 
-    --card: 0 15% 12%;
-    --card-foreground: 0 10% 90%;
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 93%;
 
-    --popover: 0 15% 12%;
-    --popover-foreground: 0 10% 90%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 93%;
 
-    --primary: 0 75% 30%;
+    --primary: 350 80% 55%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 20% 16%;
-    --secondary-foreground: 0 10% 90%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 93%;
 
-    --muted: 0 15% 14%;
-    --muted-foreground: 0 10% 55%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 55%;
 
-    --accent: 350 85% 35%;
+    --accent: 350 75% 45%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 0 15% 18%;
-    --input: 0 15% 18%;
-    --ring: 0 75% 30%;
+    --border: 0 0% 14%;
+    --input: 0 0% 14%;
+    --ring: 350 80% 55%;
 
     --radius: 1rem;
 
-    --valentine-blush: 0 25% 20%;
-    --valentine-cream: 0 15% 10%;
-    --valentine-rose: 0 75% 30%;
-    --valentine-red: 350 85% 35%;
-    --valentine-pink-light: 0 20% 16%;
-
-    --sidebar-background: 0 15% 10%;
-    --sidebar-foreground: 0 10% 90%;
-    --sidebar-primary: 0 75% 30%;
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 93%;
+    --sidebar-primary: 350 80% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 0 15% 14%;
-    --sidebar-accent-foreground: 0 10% 90%;
-    --sidebar-border: 0 15% 18%;
-    --sidebar-ring: 0 75% 30%;
-  }
-
-  .dark {
-    --background: 0 15% 6%;
-    --foreground: 0 10% 92%;
-    --card: 0 15% 10%;
-    --card-foreground: 0 10% 92%;
-    --popover: 0 15% 10%;
-    --popover-foreground: 0 10% 92%;
-    --primary: 0 75% 35%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 0 20% 14%;
-    --secondary-foreground: 0 10% 92%;
-    --muted: 0 15% 12%;
-    --muted-foreground: 0 10% 50%;
-    --accent: 350 85% 40%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 0 15% 16%;
-    --input: 0 15% 16%;
-    --ring: 0 75% 35%;
-    --sidebar-background: 0 15% 8%;
-    --sidebar-foreground: 0 10% 92%;
-    --sidebar-primary: 0 75% 35%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 0 15% 12%;
-    --sidebar-accent-foreground: 0 10% 92%;
-    --sidebar-border: 0 15% 16%;
-    --sidebar-ring: 0 75% 35%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 93%;
+    --sidebar-border: 0 0% 14%;
+    --sidebar-ring: 350 80% 55%;
   }
 }
 
@@ -101,30 +65,6 @@
     @apply bg-clip-text text-transparent;
     background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
   }
-
-  .font-script {
-    font-family: 'Dancing Script', cursive;
-  }
-
-  .heart-pattern-bg {
-    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 50 C30 50 10 35 10 22 C10 15 16 10 22 10 C26 10 29 13 30 15 C31 13 34 10 38 10 C44 10 50 15 50 22 C50 35 30 50 30 50Z' fill='hsl(0,75%25,30%25)' opacity='0.06'/%3E%3C/svg%3E");
-    background-repeat: repeat;
-  }
-}
-
-/* Floating hearts background */
-@keyframes float-heart {
-  0%, 100% { transform: translateY(0) rotate(0deg) scale(1); opacity: 0.15; }
-  25% { transform: translateY(-30px) rotate(5deg) scale(1.05); opacity: 0.25; }
-  50% { transform: translateY(-15px) rotate(-3deg) scale(1); opacity: 0.2; }
-  75% { transform: translateY(-40px) rotate(3deg) scale(1.02); opacity: 0.15; }
-}
-
-@keyframes float-up {
-  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
-  10% { opacity: 0.2; }
-  90% { opacity: 0.15; }
-  100% { transform: translateY(-100px) rotate(720deg); opacity: 0; }
 }
 
 @keyframes typewriter-cursor {
@@ -137,50 +77,7 @@
   50% { transform: scale(1.15); }
 }
 
-@keyframes pop {
-  0% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.5); opacity: 0.5; }
-  100% { transform: scale(0); opacity: 0; }
-}
-
-@keyframes glitch {
-  0%, 100% { transform: translate(0); }
-  20% { transform: translate(-2px, 2px); }
-  40% { transform: translate(2px, -2px); }
-  60% { transform: translate(-1px, -1px); }
-  80% { transform: translate(1px, 1px); }
-}
-
-@keyframes glow-pulse {
-  0%, 100% { box-shadow: 0 0 20px hsl(0 75% 30% / 0.3); }
-  50% { box-shadow: 0 0 40px hsl(0 75% 30% / 0.6); }
-}
-
-@keyframes dodge {
-  0% { transform: translate(0, 0); }
-  100% { transform: translate(var(--dodge-x, 80px), var(--dodge-y, -40px)); }
-}
-
-@keyframes heart-burst {
-  0% { transform: scale(0) rotate(0deg); opacity: 1; }
-  50% { transform: scale(1.5) rotate(15deg); opacity: 0.8; }
-  100% { transform: scale(0) rotate(-15deg); opacity: 0; }
-}
-
 @keyframes fade-in-up {
   0% { opacity: 0; transform: translateY(30px); }
   100% { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes game-heart-float {
-  0% { transform: translate(0, 0); }
-  25% { transform: translate(var(--dx1, 20px), var(--dy1, -15px)); }
-  50% { transform: translate(var(--dx2, -10px), var(--dy2, 20px)); }
-  75% { transform: translate(var(--dx3, 15px), var(--dy3, -10px)); }
-  100% { transform: translate(0, 0); }
-}
-
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
 }
